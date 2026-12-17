@@ -17,25 +17,22 @@ Compatible con: **Culdcept BEGINS 1.2.0 (Steam, versión de Windows ejecutada co
 1. Instala el juego desde Steam, ábrelo una vez y ciérralo. Cierra también cualquier descarga o actualización de Steam.
 2. Cambia al **Modo Escritorio**: botón Steam → Energía → Cambiar a escritorio.
 3. Descarga `Traduccion_Culdcept_BEGINS_ES_Linux.tar.gz` y extráelo (clic derecho → **Extraer aquí**). Se creará una carpeta con el instalador dentro.
-4. Entra en esa carpeta, haz clic derecho en un espacio vacío y elige **«Abrir terminal aquí»**. También puedes pulsar `F4` dentro de la carpeta. Se abrirá Konsole.
-5. En la terminal, escribe el siguiente comando y pulsa Enter:
-
+4. Entra en esa carpeta, haz clic derecho el archivo Traduccion_Culdcept_BEGINS_ES_Linux, y elige **Abrir en terminal / konsole**.
+   4.1. Como alternativa, puedes hacer clic derecho en un espacio vacío y elige **«Abrir terminal aquí»**. También puedes pulsar `F4` dentro de la carpeta. Se abrirá Konsole.
+   4.2. En la terminal, escribe el siguiente comando y pulsa Enter:
    ```bash
    ./Traduccion_Culdcept_BEGINS_ES_Linux
    ```
-
    **Truco:** escribe `./Tra` y pulsa `Tab` para que el nombre se complete automáticamente. Para escribir en la Deck, puedes abrir el teclado en pantalla con `Steam + X`.
-
-6. Se abrirá la ventana del instalador. Sigue los mensajes del Profesor Guntz y elige **«Instalar el mod»**.
-7. El programa busca el juego automáticamente. Si no lo encuentra, pulsa **«Examinar…»** y elige la carpeta donde está instalado (la que se llama `Culdcept BEGINS`). Si lo tienes en la tarjeta SD, suele estar en una ruta parecida a:
+5. Se abrirá la ventana del instalador. Sigue los mensajes del Profesor Guntz y elige **«Instalar el mod»**.
+6. El programa busca el juego automáticamente. Si no lo encuentra, pulsa **«Examinar…»** y elige la carpeta donde está instalado (la que se llama `Culdcept BEGINS`). Si lo tienes en la tarjeta SD, suele estar en una ruta parecida a:
 
    ```text
    /run/media/.../steamapps/common/Culdcept BEGINS
    ```
-
-8. Pulsa **«Instalar»** y espera al mensaje **«¡Mod instalado correctamente!»**. En Steam Deck tarda algo más que en un PC; no cierres la ventana ni la terminal.
-9. Cierra el instalador, vuelve al **Modo Juego** y abre el juego desde Steam.
-10. Si el icono de «Cargando» se muestra en castellano, ¡todo debería estar bien!
+7. Pulsa **«Instalar»** y espera al mensaje **«¡Mod instalado correctamente!»**. En Steam Deck tarda algo más que en un PC; no cierres la ventana ni la terminal.
+8. Cierra el instalador, vuelve al **Modo Juego** y abre el juego desde Steam.
+9. Si el icono de «Cargando» se muestra en castellano, ¡todo debería estar bien!
 
 Mientras el instalador está abierto, la terminal puede mostrar avisos que empiezan por `Fontconfig warning`. Son normales y no afectan a nada.
 
@@ -43,7 +40,7 @@ La música de fondo se puede silenciar con el altavoz de abajo a la izquierda; e
 
 ## Si aparece «Permission denied»
 
-En la misma terminal, escribe este comando, pulsa Enter y vuelve al paso 5:
+En la misma terminal, escribe este comando, pulsa Enter y vuelve al paso 4.2:
 
 ```bash
 chmod +x Traduccion_Culdcept_BEGINS_ES_Linux
