@@ -22,8 +22,6 @@ Compatible con: **Culdcept BEGINS 1.2.0 (Steam)**
 8. Cierra el instalador y abre el juego desde Steam.
 9. Si el icono de «Cargando» se muestra en castellano, ¡todo debería estar bien!
 
-La música de fondo del instalador se puede silenciar con el altavoz de abajo a la izquierda; el volumen se cambia con la barra que hay a su lado.
-
 > **Nota:** la música de fondo del instalador se puede silenciar con el altavoz de abajo a la izquierda, y su volumen se cambia con la barra que hay a su lado.
 
 ## Idioma del juego
