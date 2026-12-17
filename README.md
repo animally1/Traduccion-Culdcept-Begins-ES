@@ -164,6 +164,8 @@ cuéntalo: di en qué pantalla está y qué texto aparece, o copia el mensaje de
 
 Traducción e instalador desarrollados íntegramente por **nmaly / danimally**.
 
+Cualquier fallo, [coméntamelo por aquí o en alguna red social](https://bsky.app/profile/animally.bsky.social)
+
 Es totalmente gratuita. Si te ha sido de utilidad, puedes dejar un pequeño donativo, sin ninguna obligación,
 en [Ko-fi](https://ko-fi.com/danimally).
 
