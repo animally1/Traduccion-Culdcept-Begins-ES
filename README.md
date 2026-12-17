@@ -10,7 +10,7 @@ les arrebatas sus tierras en batallas de cartas. Gana quien mejor combine la sue
 estrategia de su baraja.
 
 **[Descargas](https://github.com/animally1/Traduccion-Culdcept-Begins-ES/releases)**
- · [Cómo instalarlo](LEEME.txt) · [Steam Deck y Linux](LEEME_Linux.txt)
+ · [Cómo instalarlo](Instalacion.md) · [Steam Deck y Linux](Instalacion_Linux.md)
 
 <p align="center">
   <img src="capturas/portada_traduccion.png" height="300" alt="Portada de la traducción al castellano de Culdcept BEGINS.">
