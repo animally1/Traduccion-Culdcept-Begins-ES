@@ -65,8 +65,8 @@ afrontar a los rivales, ya sea en la historia, en las misiones o contra otros ju
 
 La traducción incluye instaladores para Windows y para Steam Deck / Linux. Elige el correspondiente a tu sistema:
 
-- **Windows:** consulta [LEEME.txt](LEEME.txt).
-- **Steam Deck y otros Linux:** consulta [LEEME_Linux.txt](LEEME_Linux.txt).
+- **Windows:** consulta [INSTALACION.md](INSTALACION.md).
+- **Steam Deck y otros Linux:** consulta [INSTALACION_Linux.md](INSTALACION_Linux.md).
 
 > **Importante: el idioma.** El castellano se ve con el juego en **inglés**, que es el idioma con el
 > que arranca por defecto. Si eliges japonés, chino o coreano desde el menú del juego, verás ese idioma.
