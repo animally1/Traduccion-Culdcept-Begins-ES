@@ -49,7 +49,7 @@ chmod +x Traduccion_Culdcept_BEGINS_ES_Linux
 
 ## Otros sistemas Linux
 
-También funciona en otras distribuciones con Steam (incluidos Steam en Flatpak o Snap), siempre con la versión de Windows del juego ejecutada mediante Proton.
+También debería funcionar en otras distribuciones con Steam (incluidos Steam en Flatpak o Snap) con la versión de Windows del juego ejecutada mediante Proton, pero solo se ha probado en Steam Deck donde no ha dado problemas.
 
 El instalador se abre del mismo modo, desde una terminal. No hace falta instalar Python ni ningún otro componente, ni utilizar `sudo`.
 
