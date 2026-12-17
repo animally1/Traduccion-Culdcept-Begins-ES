@@ -43,7 +43,7 @@ Los detalles están en [Qué cambia el parche](#qué-cambia-el-parche), [Avisos]
 | Jugadores | 1 (sin conexión); 1 a 4 (en línea) |
 | Desarrollo y edición | Neos Corporation |
 | Plataforma | PC (Steam) |
-| Idiomas del juego | Japonés, coreano, chino simplificado, chino tradicional e inglés |
+| Idiomas del juego | Japonés, coreano, chino simplificado, chino tradicional e inglés (¡y ahora, Español!) |
 
 **Cómo se juega.** En cada turno tiras el dado y avanzas. En una casilla libre puedes invocar una criatura
 para hacerla tuya, y quien pase por ahí te paga peaje. Si caes en el territorio de un rival, puedes pagar o
