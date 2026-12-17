@@ -161,7 +161,7 @@ cuéntalo: di en qué pantalla está y qué texto aparece, o copia el mensaje de
 | v1.0 | 2026-12-12 | Primera versión, para Culdcept BEGINS 1.1.0 |
 
 **[Descargas](https://github.com/animally1/Traduccion-Culdcept-Begins-ES/releases)**
- · [Cómo instalarlo](Instalacion.md) · [Steam Deck y Linux](Instalacion_Linux.md)
+ · [Cómo instalarlo](INSTALACION.md) · [Steam Deck y Linux](INSTALACION_Linux.md)
 
 ## Autoría y apoyo
 
