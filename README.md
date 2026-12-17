@@ -1,16 +1,16 @@
 # Culdcept BEGINS (PC / Steam) — Traducción al castellano v1.2
 
 Traducción de aficionados, gratuita y no oficial, de **Culdcept BEGINS** (カルドセプト ビギンズ) al castellano.
-Contiene solo la traducción y el instalador, no el juego: necesitas tener **Culdcept BEGINS** instalado en Steam.
-No cambia las reglas, las cartas ni el equilibrio del juego: solo lo que lees.
+Contiene solo la traducción y el instalador, no el juego. Solo cambia el texto e imágenes, y no cambia
+las reglas, las cartas ni el equilibrio del juego.
 
 Culdcept es un juego de cartas que se juega sobre un tablero. Eres un Cepter: tiras el dado, recorres el
 tablero, invocas criaturas de tu libro para hacerte con el territorio, cobras peajes a tus rivales y
 les arrebatas sus tierras en batallas de cartas. Gana quien mejor combine la suerte del dado con la
-estrategia de su baraja.
+estrategia de su Libro.
 
 **[Descargas](https://github.com/animally1/Traduccion-Culdcept-Begins-ES/releases)**
- · [Cómo instalarlo](Instalacion.md) · [Steam Deck y Linux](Instalacion_Linux.md)
+ · [Cómo instalarlo](INSTALACIÓN.md) · [Steam Deck y Linux](INSTALACIÓN_Linux.md)
 
 <p align="center">
   <img src="capturas/portada_traduccion.png" height="300" alt="Portada de la traducción al castellano de Culdcept BEGINS.">
@@ -30,7 +30,7 @@ de los personajes, las reglas de las salas online y las imágenes con texto.
 | Diálogos durante la partida | Hecho | Las frases de cada personaje al ganar, perder, combatir, cobrar o pagar peajes |
 | Imágenes con texto | Hecho | Pantalla de «Cargando», carteles de ronda, rótulos de menús y atlas de iconos, con las excepciones indicadas en [Avisos](#avisos) |
 | Novedades de la 1.2.0 | Hecho | 76 textos nuevos o cambiados, incluidos los tres personajes nuevos (Bibliotecario Lorem, Peko y Estudiante) |
-| Probado en | Windows y Steam Deck | Steam, versión 1.2.0: instalación, desinstalación y reinstalación en Windows, en dos equipos distintos; versión Linux probada en Steam Deck |
+| Probado en | Windows y Steam Deck | Steam, versión 1.2.0: instalación, desinstalación y reinstalación en Windows, en dos equipos distintos / Linux probada en Steam Deck |
 
 Los detalles están en [Qué cambia el parche](#qué-cambia-el-parche), [Avisos](#avisos) y
 [Datos técnicos](#datos-técnicos).
@@ -99,7 +99,7 @@ El modo en línea funciona con normalidad: solo tú verás el juego en castellan
 **Criterio.** Los nombres, los términos y los mapas siguen un glosario propio, para que cada palabra del juego
 se llame siempre igual. Las habilidades, conjuros y efectos tienen cada uno su nombre.
 
-**Tono.** Cada rival habla con voz propia. Los consejos (Advice) de las cartas no son traducciones literales y
+**Tono.** Cada rival tiene su propio tono. Los consejos (Advice) de las cartas no son traducciones literales y
 se han adaptado para que suenen naturales en castellano dando el mismo consejo.
 
 **Revisión.** La traducción de la versión 1.2 está completa y es plenamente jugable. Algunos textos podrán
