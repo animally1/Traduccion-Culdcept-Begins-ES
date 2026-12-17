@@ -160,6 +160,9 @@ cuéntalo: di en qué pantalla está y qué texto aparece, o copia el mensaje de
 | v1.2 | 2026-12-17 | Actualizada para Culdcept BEGINS 1.2.0: 76 textos nuevos o cambiados, entre ellos los tres personajes nuevos |
 | v1.0 | 2026-12-12 | Primera versión, para Culdcept BEGINS 1.1.0 |
 
+**[Descargas](https://github.com/animally1/Traduccion-Culdcept-Begins-ES/releases)**
+ · [Cómo instalarlo](Instalacion.md) · [Steam Deck y Linux](Instalacion_Linux.md)
+
 ## Autoría y apoyo
 
 Traducción e instalador desarrollados íntegramente por **nmaly / danimally**.
