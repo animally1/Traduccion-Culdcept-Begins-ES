@@ -18,8 +18,8 @@ Compatible con: **Culdcept BEGINS 1.2.0 (Steam, versión de Windows ejecutada co
 2. Cambia al **Modo Escritorio**: botón Steam → Energía → Cambiar a escritorio.
 3. Descarga `Traduccion_Culdcept_BEGINS_ES_Linux.tar.gz` y extráelo (clic derecho → **Extraer aquí**). Se creará una carpeta con el instalador dentro.
 4. Entra en esa carpeta, haz clic derecho el archivo Traduccion_Culdcept_BEGINS_ES_Linux, y elige **Abrir en terminal / konsole**.
-   4.1. Como alternativa, puedes hacer clic derecho en un espacio vacío y elige **«Abrir terminal aquí»**. También puedes pulsar `F4` dentro de la carpeta. Se abrirá Konsole.
-   4.2. En la terminal, escribe el siguiente comando y pulsa Enter:
+4.1. Como alternativa, puedes hacer clic derecho en un espacio vacío y elige **«Abrir terminal aquí»**. También puedes pulsar `F4` dentro de la carpeta. Se abrirá Konsole.
+4.2. En la terminal, escribe el siguiente comando y pulsa Enter:
    ```bash
    ./Traduccion_Culdcept_BEGINS_ES_Linux
    ```
